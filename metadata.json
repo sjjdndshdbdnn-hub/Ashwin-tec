@@ -1,0 +1,6 @@
+{
+  "name": "Coaching Centre Website",
+  "description": "A premium coaching centre website with a luxury dark theme, electric blue accents, course cards, statistics, results leaderboard, and enquiry form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
